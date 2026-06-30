@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no"/>
+<title>信息管理系统</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- 登录页 -->
+<div id="loginPage" class="center-box">
+  <div class="login-card">
+    <h2>政务信息管理系统</h2>
+    <input id="user" placeholder="账号">
+    <input id="pass" type="password" placeholder="密码">
+    <button onclick="login()">登录</button>
+  </div>
+</div>
+
+<!-- 主系统 -->
+<div id="mainPage" class="hidden">
+
+  <div class="topbar">信息管理后台</div>
+
+  <!-- 表单 -->
+  <div class="form-box">
+    <input id="name" placeholder="姓名">
+    <select id="gender">
+      <option>男</option>
+      <option>女</option>
+    </select>
+    <input id="age" type="number" placeholder="年龄">
+    <input id="games" placeholder="陪玩游戏">
+    <input id="rank" placeholder="游戏段位">
+    <select id="student">
+      <option>在校</option>
+      <option>不上学</option>
+    </select>
+
+    <button onclick="addData()">新增</button>
+    <button onclick="exportCSV()">导出</button>
+  </div>
+
+  <!-- 数据表 -->
+  <div class="table-box">
+    <table>
+      <thead>
+        <tr>
+          <th>姓名</th><th>性别</th><th>年龄</th>
+          <th>游戏</th><th>段位</th><th>上学</th><th>操作</th>
+        </tr>
+      </thead>
+      <tbody id="list"></tbody>
+    </table>
+  </div>
+
+</div>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
